@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Choose the right Planify pricing plan for your team.">
+  <title>Planify | Pricing Plans</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">Plan<span>ify.</span></a>
+
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <a href="#pricing" class="nav-button">Get Started ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">
+        <span class="live-dot"></span>
+        SIMPLE PLANS. POWERFUL RESULTS.
+      </div>
+
+      <h1>Choose a plan that<br>
+        <span>grows with you.</span>
+      </h1>
+
+      <p>
+        Everything you need to work smarter, stay organized,
+        and achieve more. Start small and scale when you're ready.
+      </p>
+
+      <a href="#pricing" class="hero-link">Explore pricing ↓</a>
+    </section>
+
+    <section class="pricing-section" id="pricing">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-label">OUR PRICING</span>
+          <h2>Plans for every stage</h2>
+          <p>Transparent pricing. No hidden surprises.</p>
+        </div>
+
+        <div class="billing-area">
+          <span>Monthly</span>
+
+          <button class="billing-toggle"
+                  id="billingToggle"
+                  type="button"
+                  aria-label="Switch billing period"
+                  aria-pressed="false">
+            <span></span>
+          </button>
+
+          <span>Yearly</span>
+          <span class="save-badge">SAVE 20%</span>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+
+        <article class="price-card">
+          <div class="plan-icon">✦</div>
+          <h3>Starter</h3>
+          <p class="plan-description">
+            Essential tools for individuals getting started.
+          </p>
+
+          <div class="price">
+            <span class="currency">₹</span>
+            <span class="amount"
+                  data-monthly="199"
+                  data-yearly="1910">199</span>
+          </div>
+          <p class="billing-label">per month</p>
+
+          <a href="#pricing" class="plan-button"
+             data-plan="Starter">Choose Starter</a>
+
+          <div class="feature-divider"></div>
+          <p class="feature-title">WHAT'S INCLUDED</p>
+
+          <ul class="feature-list">
+            <li>✓ Basic project management</li>
+            <li>✓ 5 active projects</li>
+            <li>✓ Basic analytics</li>
+            <li>✓ Email support</li>
+            <li>✓ 1 user account</li>
+          </ul>
+        </article>
+
+        <article class="price-card popular-card">
+          <div class="popular-badge">✦ MOST POPULAR</div>
+          <div class="plan-icon">✧</div>
+          <h3>Professional</h3>
+          <p class="plan-description">
+            Advanced features for growing professionals.
+          </p>
+
+          <div class="price">
+            <span class="currency">₹</span>
+            <span class="amount"
+                  data-monthly="499"
+                  data-yearly="4790">499</span>
+          </div>
+          <p class="billing-label">per month</p>
+
+          <a href="#pricing" class="plan-button primary-button"
+             data-plan="Professional">Choose Professional</a>
+
+          <div class="feature-divider"></div>
+          <p class="feature-title">EVERYTHING IN STARTER, PLUS</p>
+
+          <ul class="feature-list">
+            <li>✓ Unlimited projects</li>
+            <li>✓ Advanced analytics</li>
+            <li>✓ Priority support</li>
+            <li>✓ Team collaboration</li>
+            <li>✓ 5 user accounts</li>
+          </ul>
+        </article>
+
+        <article class="price-card">
+          <div class="plan-icon">◇</div>
+          <h3>Team</h3>
+          <p class="plan-description">
+            Complete control for ambitious teams.
+          </p>
+
+          <div class="price">
+            <span class="currency">₹</span>
+            <span class="amount"
+                  data-monthly="999"
+                  data-yearly="9590">999</span>
+          </div>
+          <p class="billing-label">per month</p>
+
+          <a href="#pricing" class="plan-button"
+             data-plan="Team">Choose Team</a>
+
+          <div class="feature-divider"></div>
+          <p class="feature-title">EVERYTHING IN PROFESSIONAL, PLUS</p>
+
+          <ul class="feature-list">
+            <li>✓ Unlimited team members</li>
+            <li>✓ Custom reports</li>
+            <li>✓ Dedicated support</li>
+            <li>✓ Advanced security</li>
+            <li>✓ Custom integrations</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <p class="pricing-note">
+        All prices are sample demonstration prices for this project.
+        Yearly prices are billed annually.
+      </p>
+    </section>
+
+    <section class="comparison-section" id="features">
+      <div class="center-heading">
+        <span class="section-label">COMPARE PLANS</span>
+        <h2>Find your perfect fit</h2>
+        <p>Compare features and choose what works best for you.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Features</th>
+              <th>Starter</th>
+              <th class="highlight-column">Professional</th>
+              <th>Team</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Active projects</td>
+              <td>5</td>
+              <td class="highlight-column">Unlimited</td>
+              <td>Unlimited</td>
+            </tr>
+            <tr>
+              <td>Analytics</td>
+              <td>Basic</td>
+              <td class="highlight-column">Advanced</td>
+              <td>Custom</td>
+            </tr>
+            <tr>
+              <td>Team collaboration</td>
+              <td>—</td>
+              <td class="highlight-column">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Priority support</td>
+              <td>—</td>
+              <td class="highlight-column">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Custom integrations</td>
+              <td>—</td>
+              <td class="highlight-column">—</td>
+              <td>✓</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="center-heading">
+        <span class="section-label">NEED HELP?</span>
+        <h2>Frequently asked questions</h2>
+        <p>Quick answers to common questions.</p>
+      </div>
+
+      <div class="faq-list">
+
+        <details>
+          <summary>Can I change my plan later?</summary>
+          <p>Yes. You can choose another plan whenever your needs change.</p>
+        </details>
+
+        <details>
+          <summary>What is included in the Starter plan?</summary>
+          <p>The Starter plan includes basic project management, five active projects, basic analytics and email support.</p>
+        </details>
+
+        <details>
+          <summary>How does yearly billing work?</summary>
+          <p>The yearly option displays a sample annual price with a 20% saving compared with twelve monthly payments.</p>
+        </details>
+
+        <details>
+          <summary>Does this website process real payments?</summary>
+          <p>No. This is a front-end demonstration project. The plan buttons only demonstrate user interaction.</p>
+        </details>
+
+      </div>
+    </section>
+
+    <section class="bottom-cta">
+      <h2>Ready to work smarter?</h2>
+      <p>Choose your plan and take the next step.</p>
+      <a href="#pricing" class="cta-button">Explore plans ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">Plan<span>ify.</span></a>
+    <p>Designed with care. © 2026 Planify. Demo project.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
